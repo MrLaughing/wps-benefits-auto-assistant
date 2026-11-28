@@ -1,1 +1,177 @@
-KCgpID0+IHsKICAidXNlIHN0cmljdCI7CgogIGNvbnN0IHN0YXRlID0gewogICAgcnVubmluZzogZmFsc2UKICB9OwoKICBjb25zdCBzbGVlcCA9IChtcykgPT4gbmV3IFByb21pc2UoKHJlc29sdmUpID0+IHNldFRpbWVvdXQocmVzb2x2ZSwgbXMpKTsKCiAgZnVuY3Rpb24gbm9ybWFsaXplVGV4dCh2YWx1ZSkgewogICAgcmV0dXJuIFN0cmluZyh2YWx1ZSB8fCAiIikucmVwbGFjZSgvXHMrL2csICIgIikudHJpbSgpOwogIH0KCiAgZnVuY3Rpb24gbG9jYWxEYXRlS2V5KGRhdGUgPSBuZXcgRGF0ZSgpKSB7CiAgICBjb25zdCB5ZWFyID0gZGF0ZS5nZXRGdWxsWWVhcigpOwogICAgY29uc3QgbW9udGggPSBTdHJpbmcoZGF0ZS5nZXRNb250aCgpICsgMSkucGFkU3RhcnQoMiwgIjAiKTsKICAgIGNvbnN0IGRheSA9IFN0cmluZyhkYXRlLmdldERhdGUoKSkucGFkU3RhcnQoMiwgIjAiKTsKICAgIHJldHVybiBgJHt5ZWFyfS0ke21vbnRofS0ke2RheX1gOwogIH0KCiAgYXN5bmMgZnVuY3Rpb24gc2VuZE1lc3NhZ2UobWVzc2FnZSkgewogICAgdHJ5IHsKICAgICAgcmV0dXJuIGF3YWl0IGNocm9tZS5ydW50aW1lLnNlbmRNZXNzYWdlKG1lc3NhZ2UpOwogICAgfSBjYXRjaCB7CiAgICAgIHJldHVybiBudWxsOwogICAgfQogIH0KCiAgYXN5bmMgZnVuY3Rpb24gbG9nKG1lc3NhZ2UsIGxldmVsID0gImluZm8iKSB7CiAgICBjb25zdCB0ZXh0ID0gbm9ybWFsaXplVGV4dChtZXNzYWdlKTsKICAgIGNvbnNvbGUubG9nKCJbaWFtdHh0IGFzc2lzdGFudF0iLCB0ZXh0KTsKICAgIGF3YWl0IHNlbmRNZXNzYWdlKHsKICAgICAgdHlwZTogImxvZyIsCiAgICAgIGVudHJ5OiB7IGxldmVsLCBtZXNzYWdlOiB0ZXh0IH0sCiAgICAgIGNsZWFyQmFkZ2U6IGxldmVsID09PSAic3VjY2VzcyIKICAgIH0pOwogIH0KCiAgYXN5bmMgZnVuY3Rpb24gbm90aWZ5KHRpdGxlLCBtZXNzYWdlLCByZXF1aXJlQXR0ZW50aW9uID0gZmFsc2UpIHsKICAgIGF3YWl0IHNlbmRNZXNzYWdlKHsKICAgICAgdHlwZTogIm5vdGlmeSIsCiAgICAgIHRpdGxlLAogICAgICBtZXNzYWdlLAogICAgICByZXF1aXJlQXR0ZW50aW9uCiAgICB9KTsKICB9CgogIGFzeW5jIGZ1bmN0aW9uIHdhaXRGb3IoZ2V0dGVyLCB0aW1lb3V0TXMgPSAxMDAwMCwgaW50ZXJ2YWxNcyA9IDIwMCkgewogICAgY29uc3Qgc3RhcnRlZCA9IERhdGUubm93KCk7CiAgICB3aGlsZSAoRGF0ZS5ub3coKSAtIHN0YXJ0ZWQgPCB0aW1lb3V0TXMpIHsKICAgICAgY29uc3QgdmFsdWUgPSBnZXR0ZXIoKTsKICAgICAgaWYgKHZhbHVlKSB7CiAgICAgICAgcmV0dXJuIHZhbHVlOwogICAgICB9CiAgICAgIGF3YWl0IHNsZWVwKGludGVydmFsTXMpOwogICAgfQogICAgcmV0dXJuIG51bGw7CiAgfQoKICBmdW5jdGlvbiBsb2dpblJlcXVpcmVkKCkgewogICAgY29uc3QgdXNlckxpbmsgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCIuc3lzdGVtIGEudXNlciIpOwogICAgaWYgKCF1c2VyTGluaykgewogICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgICBjb25zdCB0ZXh0ID0gbm9ybWFsaXplVGV4dCh1c2VyTGluay50ZXh0Q29udGVudCk7CiAgICByZXR1cm4gL14o55m75b2VfOeZu+mZhikkLy50ZXN0KHRleHQpIHx8IHVzZXJMaW5rLmhyZWYuaW5jbHVkZXMoIi9lL21lbWJlci9sb2dpbi9sb2cuaHRtbCIpOwogIH0KCiAgZnVuY3Rpb24gbGF5ZXJNZXNzYWdlKCkgewogICAgY29uc3Qgbm9kZXMgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKAogICAgICAiLmxheXVpLWxheWVyLWNvbnRlbnQsIC5sYXl1aS1sYXllci1tc2csIC5sYXl1aS1sYXllciIKICAgICk7CiAgICBjb25zdCBtZXNzYWdlcyA9IFtdOwogICAgZm9yIChjb25zdCBub2RlIG9mIG5vZGVzKSB7CiAgICAgIGNvbnN0IHRleHQgPSBub3JtYWxpemVUZXh0KG5vZGUuaW5uZXJUZXh0IHx8IG5vZGUudGV4dENvbnRlbnQpOwogICAgICBpZiAodGV4dCAmJiAhbWVzc2FnZXMuaW5jbHVkZXModGV4dCkpIHsKICAgICAgICBtZXNzYWdlcy5wdXNoKHRleHQpOwogICAgICB9CiAgICB9CiAgICByZXR1cm4gbWVzc2FnZXMuam9pbigiXG4iKTsKICB9CgogIGFzeW5jIGZ1bmN0aW9uIG1hcmtDbGFpbWVkKCkgewogICAgYXdhaXQgY2hyb21lLnN0b3JhZ2UubG9jYWwuc2V0KHsgaWFtdHh0RGF0ZTogbG9jYWxEYXRlS2V5KCkgfSk7CiAgfQoKICBhc3luYyBmdW5jdGlvbiBydW5DaGVja0luKG9wdGlvbnMgPSB7fSkgewogICAgaWYgKHN0YXRlLnJ1bm5pbmcpIHsKICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCByZXN1bHQ6ICJydW5uaW5nIiB9OwogICAgfQoKICAgIHN0YXRlLnJ1bm5pbmcgPSB0cnVlOwogICAgdHJ5IHsKICAgICAgaWYgKCFsb2NhdGlvbi5ob3N0bmFtZS5lbmRzV2l0aCgiaWFtdHh0LmNvbSIpKSB7CiAgICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCByZXN1bHQ6ICJ3cm9uZy1wYWdlIiB9OwogICAgICB9CgogICAgICBpZiAobG9naW5SZXF1aXJlZCgpIHx8IGxvY2F0aW9uLnBhdGhuYW1lLmluY2x1ZGVzKCIvZS9tZW1iZXIvbG9naW4vIikpIHsKICAgICAgICBjb25zdCBtZXNzYWdlID0gImlhbXR4dCDlsJrmnKrnmbvlvZXvvIzlt7Lot7Pov4fnrb7liLDvvJvor7flnKggRWRnZSDkuK3miYvliqjnmbvlvZXlkI7lho3ngrnigJznq4vljbPmiafooYzigJ3jgIIiOwogICAgICAgIGF3YWl0IGxvZyhtZXNzYWdlLCAid2FybmluZyIpOwogICAgICAgIGF3YWl0IG5vdGlmeSgiaWFtdHh0IOetvuWIsOmcgOimgeeZu+W9lSIsIG1lc3NhZ2UsIHRydWUpOwogICAgICAgIHJldHVybiB7IG9rOiBmYWxzZSwgcmVzdWx0OiAibG9naW4tcmVxdWlyZWQiIH07CiAgICAgIH0KCiAgICAgIGNvbnN0IHNpZ25CdXR0b24gPSBhd2FpdCB3YWl0Rm9yKCgpID0+IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoIiNzaWduaW4iKSk7CiAgICAgIGlmICghc2lnbkJ1dHRvbikgewogICAgICAgIGF3YWl0IGxvZygiaWFtdHh0IOmhtemdouayoeacieaJvuWIsOKAnOetvuWIsOKAneaMiemSru+8jOW3sui3s+i/h+OAgiIsICJ3YXJuaW5nIik7CiAgICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCByZXN1bHQ6ICJtaXNzaW5nLWJ1dHRvbiIgfTsKICAgICAgfQoKICAgICAgY29uc3QgZGF0YSA9IGF3YWl0IGNocm9tZS5zdG9yYWdlLmxvY2FsLmdldCh7IGlhbXR4dERhdGU6ICIiIH0pOwogICAgICBpZiAoIW9wdGlvbnMuZm9yY2UgJiYgZGF0YS5pYW10eHREYXRlID09PSBsb2NhbERhdGVLZXkoKSkgewogICAgICAgIGF3YWl0IGxvZygiaWFtdHh0IOS7iuWkqeW3sue7j+etvuWIsO+8jOi3s+i/h+mHjeWkjeeCueWHu+OAgiIpOwogICAgICAgIHJldHVybiB7IG9rOiB0cnVlLCByZXN1bHQ6ICJhbHJlYWR5LWRvbmUiIH07CiAgICAgIH0KCiAgICAgIHNpZ25CdXR0b24uY2xpY2soKTsKICAgICAgYXdhaXQgc2xlZXAoNTAwKTsKCiAgICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IHdhaXRGb3IoKCkgPT4gewogICAgICAgIGlmIChsb2dpblJlcXVpcmVkKCkgfHwgbG9jYXRpb24ucGF0aG5hbWUuaW5jbHVkZXMoIi9lL21lbWJlci9sb2dpbi8iKSkgewogICAgICAgICAgcmV0dXJuIHsgbG9naW46IHRydWUsIHRleHQ6ICIiIH07CiAgICAgICAgfQogICAgICAgIGNvbnN0IHRleHQgPSBsYXllck1lc3NhZ2UoKTsKICAgICAgICByZXR1cm4gdGV4dCA/IHsgbG9naW46IGZhbHNlLCB0ZXh0IH0gOiBudWxsOwogICAgICB9LCA5MDAwKTsKCiAgICAgIGlmICghcmVzdWx0KSB7CiAgICAgICAgY29uc3QgbWVzc2FnZSA9ICJpYW10eHQg562+5Yiw5ZCO5pyq5qOA5rWL5Yiw57uT5p6c77yM6K+35omT5byAIGlhbXR4dCDpobXpnaLnoa7orqTjgIIiOwogICAgICAgIGF3YWl0IGxvZyhtZXNzYWdlLCAid2FybmluZyIpOwogICAgICAgIGF3YWl0IG5vdGlmeSgiaWFtdHh0IOetvuWIsOe7k+aenOacquefpSIsIG1lc3NhZ2UsIHRydWUpOwogICAgICAgIHJldHVybiB7IG9rOiBmYWxzZSwgcmVzdWx0OiAidW5rbm93biIgfTsKICAgICAgfQoKICAgICAgaWYgKHJlc3VsdC5sb2dpbiB8fCAvbm9sb2dpbi9pLnRlc3QocmVzdWx0LnRleHQpKSB7CiAgICAgICAgY29uc3QgbWVzc2FnZSA9ICJpYW10eHQg55m75b2V54q25oCB5bey5aSx5pWI77yM562+5Yiw5pyq5a6M5oiQ77yb6K+35omL5Yqo55m75b2V5ZCO5YaN54K54oCc56uL5Y2z5omn6KGM4oCd44CCIjsKICAgICAgICBhd2FpdCBsb2cobWVzc2FnZSwgIndhcm5pbmciKTsKICAgICAgICBhd2FpdCBub3RpZnkoImlhbXR4dCDnrb7liLDpnIDopoHnmbvlvZUiLCBtZXNzYWdlLCB0cnVlKTsKICAgICAgICByZXR1cm4geyBvazogZmFsc2UsIHJlc3VsdDogImxvZ2luLXJlcXVpcmVkIiB9OwogICAgICB9CgogICAgICBpZiAoL+W3sue7j+etvnznrb7ov4d85bey562+5YiwLy50ZXN0KHJlc3VsdC50ZXh0KSkgewogICAgICAgIGF3YWl0IG1hcmtDbGFpbWVkKCk7CiAgICAgICAgYXdhaXQgbG9nKCJpYW10eHQg5LuK5aSp5bey57uP562+5Yiw6L+H5LqG44CCIiwgInN1Y2Nlc3MiKTsKICAgICAgICByZXR1cm4geyBvazogdHJ1ZSwgcmVzdWx0OiAiYWxyZWFkeSIgfTsKICAgICAgfQoKICAgICAgaWYgKC/lpLHotKV86ZSZ6K+vfOW8guW4uHxlcnJvci9pLnRlc3QocmVzdWx0LnRleHQpKSB7CiAgICAgICAgYXdhaXQgbG9nKGBpYW10eHQg562+5Yiw5aSx6LSl77yaJHtyZXN1bHQudGV4dH1gLCAiZXJyb3IiKTsKICAgICAgICBhd2FpdCBub3RpZnkoImlhbXR4dCDnrb7liLDlpLHotKUiLCByZXN1bHQudGV4dCwgdHJ1ZSk7CiAgICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCByZXN1bHQ6ICJmYWlsZWQiIH07CiAgICAgIH0KCiAgICAgIGF3YWl0IG1hcmtDbGFpbWVkKCk7CiAgICAgIGF3YWl0IGxvZyhgaWFtdHh0IOetvuWIsOWujOaIkO+8miR7cmVzdWx0LnRleHR9YCwgInN1Y2Nlc3MiKTsKICAgICAgcmV0dXJuIHsgb2s6IHRydWUsIHJlc3VsdDogInN1Y2Nlc3MiIH07CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICBjb25zdCBtZXNzYWdlID0gYGlhbXR4dCDnrb7liLDmiafooYzlpLHotKXvvJoke2Vycm9yLm1lc3NhZ2UgfHwgZXJyb3J9YDsKICAgICAgYXdhaXQgbG9nKG1lc3NhZ2UsICJlcnJvciIpOwogICAgICBhd2FpdCBub3RpZnkoImlhbXR4dCDnrb7liLDmiafooYzlpLHotKUiLCBtZXNzYWdlLCB0cnVlKTsKICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCByZXN1bHQ6ICJlcnJvciIgfTsKICAgIH0gZmluYWxseSB7CiAgICAgIHN0YXRlLnJ1bm5pbmcgPSBmYWxzZTsKICAgIH0KICB9CgogIGNocm9tZS5ydW50aW1lLm9uTWVzc2FnZS5hZGRMaXN0ZW5lcigobWVzc2FnZSwgX3NlbmRlciwgc2VuZFJlc3BvbnNlKSA9PiB7CiAgICBpZiAobWVzc2FnZT8udHlwZSAhPT0gInJ1bi1pYW10eHQtbm93IikgewogICAgICByZXR1cm4gZmFsc2U7CiAgICB9CgogICAgcnVuQ2hlY2tJbih7IGZvcmNlOiBCb29sZWFuKG1lc3NhZ2UuZm9yY2UpIH0pCiAgICAgIC50aGVuKChyZXN1bHQpID0+IHNlbmRSZXNwb25zZSh7IG9rOiByZXN1bHQub2ssIHJlc3VsdDogcmVzdWx0LnJlc3VsdCB9KSkKICAgICAgLmNhdGNoKChlcnJvcikgPT4gc2VuZFJlc3BvbnNlKHsgb2s6IGZhbHNlLCBlcnJvcjogU3RyaW5nKGVycm9yPy5tZXNzYWdlIHx8IGVycm9yKSB9KSk7CiAgICByZXR1cm4gdHJ1ZTsKICB9KTsKfSkoKTsK
+(() => {
+  "use strict";
+
+  const state = {
+    running: false
+  };
+
+  const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+  function normalizeText(value) {
+    return String(value || "").replace(/\s+/g, " ").trim();
+  }
+
+  function localDateKey(date = new Date()) {
+    const year = date.getFullYear();
+    const month = String(date.getMonth() + 1).padStart(2, "0");
+    const day = String(date.getDate()).padStart(2, "0");
+    return `${year}-${month}-${day}`;
+  }
+
+  async function sendMessage(message) {
+    try {
+      return await chrome.runtime.sendMessage(message);
+    } catch {
+      return null;
+    }
+  }
+
+  async function log(message, level = "info") {
+    const text = normalizeText(message);
+    console.log("[iamtxt assistant]", text);
+    await sendMessage({
+      type: "log",
+      entry: { level, message: text },
+      clearBadge: level === "success"
+    });
+  }
+
+  async function notify(title, message, requireAttention = false) {
+    await sendMessage({
+      type: "notify",
+      title,
+      message,
+      requireAttention
+    });
+  }
+
+  async function waitFor(getter, timeoutMs = 10000, intervalMs = 200) {
+    const started = Date.now();
+    while (Date.now() - started < timeoutMs) {
+      const value = getter();
+      if (value) {
+        return value;
+      }
+      await sleep(intervalMs);
+    }
+    return null;
+  }
+
+  function loginRequired() {
+    const userLink = document.querySelector(".system a.user");
+    if (!userLink) {
+      return false;
+    }
+    const text = normalizeText(userLink.textContent);
+    return /^(登录|登陆)$/.test(text) || userLink.href.includes("/e/member/login/log.html");
+  }
+
+  function layerMessage() {
+    const nodes = document.querySelectorAll(
+      ".layui-layer-content, .layui-layer-msg, .layui-layer"
+    );
+    const messages = [];
+    for (const node of nodes) {
+      const text = normalizeText(node.innerText || node.textContent);
+      if (text && !messages.includes(text)) {
+        messages.push(text);
+      }
+    }
+    return messages.join("\n");
+  }
+
+  async function markClaimed() {
+    await chrome.storage.local.set({ iamtxtDate: localDateKey() });
+  }
+
+  async function runCheckIn(options = {}) {
+    if (state.running) {
+      return { ok: false, result: "running" };
+    }
+
+    state.running = true;
+    try {
+      if (!location.hostname.endsWith("iamtxt.com")) {
+        return { ok: false, result: "wrong-page" };
+      }
+
+      if (loginRequired() || location.pathname.includes("/e/member/login/")) {
+        const message = "iamtxt 尚未登录，已跳过签到；请在 Edge 中手动登录后再点“立即执行”。";
+        await log(message, "warning");
+        await notify("iamtxt 签到需要登录", message, true);
+        return { ok: false, result: "login-required" };
+      }
+
+      const signButton = await waitFor(() => document.querySelector("#signin"));
+      if (!signButton) {
+        await log("iamtxt 页面没有找到“签到”按钮，已跳过。", "warning");
+        return { ok: false, result: "missing-button" };
+      }
+
+      const data = await chrome.storage.local.get({ iamtxtDate: "" });
+      if (!options.force && data.iamtxtDate === localDateKey()) {
+        await log("iamtxt 今天已经签到，跳过重复点击。");
+        return { ok: true, result: "already-done" };
+      }
+
+      signButton.click();
+      await sleep(500);
+
+      const result = await waitFor(() => {
+        if (loginRequired() || location.pathname.includes("/e/member/login/")) {
+          return { login: true, text: "" };
+        }
+        const text = layerMessage();
+        return text ? { login: false, text } : null;
+      }, 9000);
+
+      if (!result) {
+        const message = "iamtxt 签到后未检测到结果，请打开 iamtxt 页面确认。";
+        await log(message, "warning");
+        await notify("iamtxt 签到结果未知", message, true);
+        return { ok: false, result: "unknown" };
+      }
+
+      if (result.login || /nologin/i.test(result.text)) {
+        const message = "iamtxt 登录状态已失效，签到未完成；请手动登录后再点“立即执行”。";
+        await log(message, "warning");
+        await notify("iamtxt 签到需要登录", message, true);
+        return { ok: false, result: "login-required" };
+      }
+
+      if (/已经签|签过|已签到/.test(result.text)) {
+        await markClaimed();
+        await log("iamtxt 今天已经签到过了。", "success");
+        return { ok: true, result: "already" };
+      }
+
+      if (/失败|错误|异常|error/i.test(result.text)) {
+        await log(`iamtxt 签到失败：${result.text}`, "error");
+        await notify("iamtxt 签到失败", result.text, true);
+        return { ok: false, result: "failed" };
+      }
+
+      await markClaimed();
+      await log(`iamtxt 签到完成：${result.text}`, "success");
+      return { ok: true, result: "success" };
+    } catch (error) {
+      const message = `iamtxt 签到执行失败：${error.message || error}`;
+      await log(message, "error");
+      await notify("iamtxt 签到执行失败", message, true);
+      return { ok: false, result: "error" };
+    } finally {
+      state.running = false;
+    }
+  }
+
+  chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
+    if (message?.type !== "run-iamtxt-now") {
+      return false;
+    }
+
+    runCheckIn({ force: Boolean(message.force) })
+      .then((result) => sendResponse({ ok: result.ok, result: result.result }))
+      .catch((error) => sendResponse({ ok: false, error: String(error?.message || error) }));
+    return true;
+  });
+})();
