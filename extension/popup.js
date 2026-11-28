@@ -1,1 +1,93 @@
-Y29uc3QgZW5hYmxlZElucHV0ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImVuYWJsZWQiKTsKY29uc3QgcnVuQnV0dG9uID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInJ1bi1ub3ciKTsKY29uc3Qgb3BlbkJ1dHRvbiA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJvcGVuLXBhZ2VzIik7CmNvbnN0IHJlZnJlc2hCdXR0b24gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicmVmcmVzaCIpOwpjb25zdCBsb2dzQm94ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImxvZ3MiKTsKY29uc3Qgc2NoZWR1bGUgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgic2NoZWR1bGUiKTsKCmZ1bmN0aW9uIGZvcm1hdERhdGUodmFsdWUpIHsKICBpZiAoIXZhbHVlKSB7CiAgICByZXR1cm4gIuacquWuieaOkiI7CiAgfQogIHJldHVybiBuZXcgRGF0ZSh2YWx1ZSkudG9Mb2NhbGVTdHJpbmcoInpoLUNOIiwgewogICAgeWVhcjogIm51bWVyaWMiLAogICAgbW9udGg6ICIyLWRpZ2l0IiwKICAgIGRheTogIjItZGlnaXQiLAogICAgaG91cjogIjItZGlnaXQiLAogICAgbWludXRlOiAiMi1kaWdpdCIsCiAgICBob3VyMTI6IGZhbHNlCiAgfSk7Cn0KCmZ1bmN0aW9uIHJlbmRlckxvZ3MobG9ncyA9IFtdKSB7CiAgbG9nc0JveC5yZXBsYWNlQ2hpbGRyZW4oKTsKICBpZiAoIWxvZ3MubGVuZ3RoKSB7CiAgICBsb2dzQm94LnRleHRDb250ZW50ID0gIui/mOayoeacieaJp+ihjOiusOW9lSI7CiAgICByZXR1cm47CiAgfQoKICBmb3IgKGNvbnN0IGVudHJ5IG9mIGxvZ3Muc2xpY2UoMCwgMzApKSB7CiAgICBjb25zdCBsaW5lID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgiZGl2Iik7CiAgICBsaW5lLmRhdGFzZXQubGV2ZWwgPSBlbnRyeS5sZXZlbCB8fCAiaW5mbyI7CiAgICBjb25zdCB0aW1lID0gbmV3IERhdGUoZW50cnkudGltZSkudG9Mb2NhbGVTdHJpbmcoInpoLUNOIiwgewogICAgICB5ZWFyOiAibnVtZXJpYyIsCiAgICAgIG1vbnRoOiAiMi1kaWdpdCIsCiAgICAgIGRheTogIjItZGlnaXQiLAogICAgICBob3VyOiAiMi1kaWdpdCIsCiAgICAgIG1pbnV0ZTogIjItZGlnaXQiLAogICAgICBzZWNvbmQ6ICIyLWRpZ2l0IiwKICAgICAgaG91cjEyOiBmYWxzZQogICAgfSk7CiAgICBsaW5lLnRleHRDb250ZW50ID0gYCR7dGltZX0gICR7ZW50cnkubWVzc2FnZX1gOwogICAgbG9nc0JveC5hcHBlbmRDaGlsZChsaW5lKTsKICB9Cn0KCmFzeW5jIGZ1bmN0aW9uIGxvYWRTdGF0ZSgpIHsKICBjb25zdCBzdGF0ZSA9IGF3YWl0IGNocm9tZS5ydW50aW1lLnNlbmRNZXNzYWdlKHsgdHlwZTogImdldC1zdGF0ZSIgfSk7CiAgaWYgKCFzdGF0ZSkgewogICAgcmV0dXJuOwogIH0KICBlbmFibGVkSW5wdXQuY2hlY2tlZCA9IEJvb2xlYW4oc3RhdGUuZW5hYmxlZCk7CiAgcmVuZGVyTG9ncyhzdGF0ZS5sb2dzKTsKICBzY2hlZHVsZS50ZXh0Q29udGVudCA9IGDkuIvmrKHmiZPlvIDvvJoke2Zvcm1hdERhdGUoc3RhdGUub3BlbkFsYXJtQXQpfSDCtyDkuIvmrKHpooTng63vvJoke2Zvcm1hdERhdGUoCiAgICBzdGF0ZS5ob3RBbGFybUF0CiAgKX1gOwp9Cgphc3luYyBmdW5jdGlvbiB3aXRoQnVzeShidXR0b24sIGFjdGlvbikgewogIGNvbnN0IG9yaWdpbmFsID0gYnV0dG9uLnRleHRDb250ZW50OwogIGJ1dHRvbi5kaXNhYmxlZCA9IHRydWU7CiAgYnV0dG9uLnRleHRDb250ZW50ID0gIuaJp+ihjOS4rS4uLiI7CiAgdHJ5IHsKICAgIGF3YWl0IGFjdGlvbigpOwogICAgYXdhaXQgbG9hZFN0YXRlKCk7CiAgfSBmaW5hbGx5IHsKICAgIGJ1dHRvbi5kaXNhYmxlZCA9IGZhbHNlOwogICAgYnV0dG9uLnRleHRDb250ZW50ID0gb3JpZ2luYWw7CiAgfQp9CgplbmFibGVkSW5wdXQuYWRkRXZlbnRMaXN0ZW5lcigiY2hhbmdlIiwgYXN5bmMgKCkgPT4gewogIGF3YWl0IGNocm9tZS5ydW50aW1lLnNlbmRNZXNzYWdlKHsKICAgIHR5cGU6ICJzZXQtZW5hYmxlZCIsCiAgICBlbmFibGVkOiBlbmFibGVkSW5wdXQuY2hlY2tlZAogIH0pOwogIGF3YWl0IGxvYWRTdGF0ZSgpOwp9KTsKCnJ1bkJ1dHRvbi5hZGRFdmVudExpc3RlbmVyKCJjbGljayIsICgpID0+IHsKICB3aXRoQnVzeShydW5CdXR0b24sIGFzeW5jICgpID0+IHsKICAgIGF3YWl0IGNocm9tZS5ydW50aW1lLnNlbmRNZXNzYWdlKHsgdHlwZTogInJ1bi1ub3ciIH0pOwogIH0pOwp9KTsKCm9wZW5CdXR0b24uYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCAoKSA9PiB7CiAgd2l0aEJ1c3kob3BlbkJ1dHRvbiwgYXN5bmMgKCkgPT4gewogICAgYXdhaXQgY2hyb21lLnJ1bnRpbWUuc2VuZE1lc3NhZ2UoeyB0eXBlOiAib3Blbi1wYWdlcyIgfSk7CiAgfSk7Cn0pOwoKcmVmcmVzaEJ1dHRvbi5hZGRFdmVudExpc3RlbmVyKCJjbGljayIsIGxvYWRTdGF0ZSk7Cgpsb2FkU3RhdGUoKTsK
+const enabledInput = document.getElementById("enabled");
+const runButton = document.getElementById("run-now");
+const openButton = document.getElementById("open-pages");
+const refreshButton = document.getElementById("refresh");
+const logsBox = document.getElementById("logs");
+const schedule = document.getElementById("schedule");
+
+function formatDate(value) {
+  if (!value) {
+    return "未安排";
+  }
+  return new Date(value).toLocaleString("zh-CN", {
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false
+  });
+}
+
+function renderLogs(logs = []) {
+  logsBox.replaceChildren();
+  if (!logs.length) {
+    logsBox.textContent = "还没有执行记录";
+    return;
+  }
+
+  for (const entry of logs.slice(0, 30)) {
+    const line = document.createElement("div");
+    line.dataset.level = entry.level || "info";
+    const time = new Date(entry.time).toLocaleString("zh-CN", {
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hour12: false
+    });
+    line.textContent = `${time}  ${entry.message}`;
+    logsBox.appendChild(line);
+  }
+}
+
+async function loadState() {
+  const state = await chrome.runtime.sendMessage({ type: "get-state" });
+  if (!state) {
+    return;
+  }
+  enabledInput.checked = Boolean(state.enabled);
+  renderLogs(state.logs);
+  schedule.textContent = `下次打开：${formatDate(state.openAlarmAt)} · 下次预热：${formatDate(
+    state.hotAlarmAt
+  )}`;
+}
+
+async function withBusy(button, action) {
+  const original = button.textContent;
+  button.disabled = true;
+  button.textContent = "执行中...";
+  try {
+    await action();
+    await loadState();
+  } finally {
+    button.disabled = false;
+    button.textContent = original;
+  }
+}
+
+enabledInput.addEventListener("change", async () => {
+  await chrome.runtime.sendMessage({
+    type: "set-enabled",
+    enabled: enabledInput.checked
+  });
+  await loadState();
+});
+
+runButton.addEventListener("click", () => {
+  withBusy(runButton, async () => {
+    await chrome.runtime.sendMessage({ type: "run-now" });
+  });
+});
+
+openButton.addEventListener("click", () => {
+  withBusy(openButton, async () => {
+    await chrome.runtime.sendMessage({ type: "open-pages" });
+  });
+});
+
+refreshButton.addEventListener("click", loadState);
+
+loadState();
