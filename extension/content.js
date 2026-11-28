@@ -576,9 +576,6 @@
     await log("检查 7 天、1 个月、3 个月会员奖励...");
     // The separate 1-day invite card is not .member-item, so the first one is 7-day.
     const sevenDayCard = cards[0];
-    if (sevenDayCard) {
-      await waitForSevenDayClaimWindow(sevenDayCard);
-    }
 
     for (const [index, card] of cards.entries()) {
       if (detectCaptcha()) {
@@ -593,8 +590,11 @@
       }
 
       if (text.includes("立刻领取")) {
-        const attemptLimit = card === sevenDayCard ? MEMBER_CLAIM_RETRY_LIMIT : 1;
-        await claimImmediateMemberReward(card, index, attemptLimit);
+        if (card === sevenDayCard) {
+          await log("7 天会员卡留到 10:00 流程中领取，日常任务先跳过。");
+          continue;
+        }
+        await claimImmediateMemberReward(card, index, 1);
         await sleep(1200);
         continue;
       }
@@ -669,6 +669,33 @@
 
     await log("限量爆款已处理完，现在检查 7 天会员卡“立刻领取”...");
     await claimImmediateMemberReward(card, 0, MEMBER_CLAIM_RETRY_LIMIT);
+  }
+
+  async function runSevenDayCardPrePass() {
+    const root = document.querySelector(".divide-prize-box");
+    const card = root?.querySelector(".member-item");
+    if (!card) {
+      await log("10:00 未找到 7 天会员卡，跳过抢先领取。", "warning");
+      return;
+    }
+
+    await waitForSevenDayClaimWindow(card);
+
+    const button = card.querySelector(".trial-btn");
+    const text = elementText(button);
+    if (!button || !isVisible(button) || !text.includes("立刻领取")) {
+      await log(`10:00 抢先检查 7 天会员卡：当前状态为“${text || "无按钮"}”。`);
+      return;
+    }
+
+    if (detectCaptcha()) {
+      if (!(await waitForCaptchaToBeSolved("7 天会员卡抢先领取"))) {
+        return;
+      }
+    }
+
+    await log("10:00 先尝试领取 7 天会员卡 1 次，然后去抢限量爆款...");
+    await claimImmediateMemberReward(card, 0, 1);
   }
 
   async function runFragmentCheckIn() {
@@ -1031,6 +1058,13 @@
 
     if (detectCaptcha()) {
       if (!(await waitForCaptchaToBeSolved("10:00 限量福利"))) {
+        return "captcha";
+      }
+    }
+
+    await runSevenDayCardPrePass();
+    if (detectCaptcha()) {
+      if (!(await waitForCaptchaToBeSolved("7 天会员卡抢先领取"))) {
         return "captcha";
       }
     }
