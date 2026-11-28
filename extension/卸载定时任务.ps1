@@ -1,1 +1,10 @@
-JEVycm9yQWN0aW9uUHJlZmVyZW5jZSA9ICJTdG9wIgokdGFza05hbWUgPSAiV1BT56aP5Yip6Ieq5Yqo5Yqp5omLLeaJk+W8gOmhtemdoiIKCiR0YXNrID0gR2V0LVNjaGVkdWxlZFRhc2sgLVRhc2tOYW1lICR0YXNrTmFtZSAtRXJyb3JBY3Rpb24gU2lsZW50bHlDb250aW51ZQppZiAoJHRhc2spIHsKICBVbnJlZ2lzdGVyLVNjaGVkdWxlZFRhc2sgLVRhc2tOYW1lICR0YXNrTmFtZSAtQ29uZmlybTokZmFsc2UKICBXcml0ZS1Ib3N0ICLlt7LliKDpmaTorqHliJLku7vliqHvvJokdGFza05hbWUiCn0gZWxzZSB7CiAgV3JpdGUtSG9zdCAi6K6h5YiS5Lu75Yqh5LiN5a2Y5Zyo77yaJHRhc2tOYW1lIgp9Cg==
+$ErrorActionPreference = "Stop"
+$taskName = "WPS福利自动助手-打开页面"
+
+$task = Get-ScheduledTask -TaskName $taskName -ErrorAction SilentlyContinue
+if ($task) {
+  Unregister-ScheduledTask -TaskName $taskName -Confirm:$false
+  Write-Host "已删除计划任务：$taskName"
+} else {
+  Write-Host "计划任务不存在：$taskName"
+}
