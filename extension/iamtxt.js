@@ -104,8 +104,7 @@
 
       const signButton = await waitFor(() => document.querySelector("#signin"));
       if (!signButton) {
-        await log("iamtxt 页面没有找到“签到”按钮，已跳过。", "warning");
-        return { ok: false, result: "missing-button" };
+        await log("iamtxt 页面没有旧式“签到”按钮，改用站内签到接口。");
       }
 
       const data = await chrome.storage.local.get({ iamtxtDate: "" });
@@ -114,45 +113,55 @@
         return { ok: true, result: "already-done" };
       }
 
-      signButton.click();
-      await sleep(500);
-
-      const result = await waitFor(() => {
-        if (loginRequired() || location.pathname.includes("/e/member/login/")) {
-          return { login: true, text: "" };
-        }
-        const text = layerMessage();
-        return text ? { login: false, text } : null;
-      }, 9000);
-
-      if (!result) {
-        const message = "iamtxt 签到后未检测到结果，请打开 iamtxt 页面确认。";
-        await log(message, "warning");
-        await notify("iamtxt 签到结果未知", message, true);
-        return { ok: false, result: "unknown" };
+      let response;
+      try {
+        response = await fetch("https://www.iamtxt.com/e/extend/signin.php", {
+          method: "POST",
+          credentials: "include",
+          headers: {
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            "X-Requested-With": "XMLHttpRequest"
+          },
+          body: "userid=0"
+        });
+      } catch (error) {
+        const message = `iamtxt 签到请求失败：${error.message || error}`;
+        await log(message, "error");
+        await notify("iamtxt 签到请求失败", message, true);
+        return { ok: false, result: "request-error" };
       }
 
-      if (result.login || /nologin/i.test(result.text)) {
+      const responseText = normalizeText(await response.text());
+      const resultText = responseText || layerMessage();
+
+      if (!response.ok || /nologin|未登录|请登录|登陆/i.test(resultText)) {
         const message = "iamtxt 登录状态已失效，签到未完成；请手动登录后再点“立即执行”。";
         await log(message, "warning");
         await notify("iamtxt 签到需要登录", message, true);
         return { ok: false, result: "login-required" };
       }
 
-      if (/已经签|签过|已签到/.test(result.text)) {
+      if (!resultText) {
+        const message = "iamtxt 签到后未检测到结果，请打开 iamtxt 页面确认。";
+        await log(message, "warning");
+        await notify("iamtxt 签到结果未知", message, true);
+        return { ok: false, result: "unknown" };
+      }
+
+      if (/已经签|签过|已签到|今天已/.test(resultText)) {
         await markClaimed();
         await log("iamtxt 今天已经签到过了。", "success");
         return { ok: true, result: "already" };
       }
 
-      if (/失败|错误|异常|error/i.test(result.text)) {
-        await log(`iamtxt 签到失败：${result.text}`, "error");
-        await notify("iamtxt 签到失败", result.text, true);
+      if (/失败|错误|异常|error/i.test(resultText)) {
+        await log(`iamtxt 签到失败：${resultText}`, "error");
+        await notify("iamtxt 签到失败", resultText, true);
         return { ok: false, result: "failed" };
       }
 
       await markClaimed();
-      await log(`iamtxt 签到完成：${result.text}`, "success");
+      await log(`iamtxt 签到完成：${resultText}`, "success");
       return { ok: true, result: "success" };
     } catch (error) {
       const message = `iamtxt 签到执行失败：${error.message || error}`;
