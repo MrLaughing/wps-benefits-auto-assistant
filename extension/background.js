@@ -1,1 +1,384 @@
-Y29uc3QgUEFHRVMgPSB7CiAgdGFzazogImh0dHBzOi8vcGVyc29uYWwtYWN0Lndwcy5jbi9ydWJpazIvcG9ydGFsL0hEMjAyNTAzMTgyMTIwMTgyMi9ZTTIwMjUwNDA5MDg1NTgyNjk/Y3NfZnJvbT1kengmdGNtcD1kengmcG9zaXRpb249cGNfeXNtYjEwMDNfcGNfZHp4X3J3engmaGlkZS1iYW5uZXItdXNlcmluZm89MSIsCiAgYmVuZWZpdHM6CiAgICAiaHR0cHM6Ly9wZXJzb25hbC1hY3Qud3BzLmNuL3J1YmlrMi9wb3J0YWwvSEQyMDI1MDMxNzIxMzM5NDUwL1lNMjAyNTAzMTcyMTMzMTMyNj9wb3NpdGlvbj1hbmRyb2lkX2F0eV9mbF9ncnp4MjAwMiIsCiAgaWFtdHh0OiAiaHR0cHM6Ly93d3cuaWFtdHh0LmNvbS8iCn07Cgpjb25zdCBQQUdFX01BVENIRVJTID0gewogIHRhc2s6ICIvSEQyMDI1MDMxODIxMjAxODIyLyIsCiAgYmVuZWZpdHM6ICIvSEQyMDI1MDMxNzIxMzM5NDUwLyIsCiAgaWFtdHh0OiAiaWFtdHh0LmNvbSIKfTsKCmNvbnN0IEFMQVJNUyA9IHsKICBvcGVuOiAid3BzLWRhaWx5LW9wZW4iLAogIGhvdDogIndwcy1ob3QtcHJlcGFyZSIKfTsKCmNvbnN0IExPR19SRVRFTlRJT05fREFZUyA9IDc7CmNvbnN0IE1BWF9MT0dTID0gMjAwMDsKCmZ1bmN0aW9uIG5leHRMb2NhbFRpbWUoaG91ciwgbWludXRlLCBzZWNvbmQgPSAwKSB7CiAgY29uc3Qgbm93ID0gbmV3IERhdGUoKTsKICBjb25zdCB0YXJnZXQgPSBuZXcgRGF0ZShub3cpOwogIHRhcmdldC5zZXRIb3Vycyhob3VyLCBtaW51dGUsIHNlY29uZCwgMCk7CiAgaWYgKHRhcmdldC5nZXRUaW1lKCkgPD0gbm93LmdldFRpbWUoKSkgewogICAgdGFyZ2V0LnNldERhdGUodGFyZ2V0LmdldERhdGUoKSArIDEpOwogIH0KICByZXR1cm4gdGFyZ2V0Owp9CgpmdW5jdGlvbiBsb2NhbERhdGVLZXkoZGF0ZSA9IG5ldyBEYXRlKCkpIHsKICBjb25zdCB5ZWFyID0gZGF0ZS5nZXRGdWxsWWVhcigpOwogIGNvbnN0IG1vbnRoID0gU3RyaW5nKGRhdGUuZ2V0TW9udGgoKSArIDEpLnBhZFN0YXJ0KDIsICIwIik7CiAgY29uc3QgZGF5ID0gU3RyaW5nKGRhdGUuZ2V0RGF0ZSgpKS5wYWRTdGFydCgyLCAiMCIpOwogIHJldHVybiBgJHt5ZWFyfS0ke21vbnRofS0ke2RheX1gOwp9Cgphc3luYyBmdW5jdGlvbiBpc0VuYWJsZWQoKSB7CiAgY29uc3QgZGF0YSA9IGF3YWl0IGNocm9tZS5zdG9yYWdlLmxvY2FsLmdldCh7IGVuYWJsZWQ6IHRydWUgfSk7CiAgcmV0dXJuIGRhdGEuZW5hYmxlZCAhPT0gZmFsc2U7Cn0KCmFzeW5jIGZ1bmN0aW9uIHNjaGVkdWxlQWxhcm1zKCkgewogIGF3YWl0IGNocm9tZS5hbGFybXMuY2xlYXIoQUxBUk1TLm9wZW4pOwogIGF3YWl0IGNocm9tZS5hbGFybXMuY2xlYXIoQUxBUk1TLmhvdCk7CgogIGlmICghKGF3YWl0IGlzRW5hYmxlZCgpKSkgewogICAgcmV0dXJuOwogIH0KCiAgICBhd2FpdCBjaHJvbWUuYWxhcm1zLmNyZWF0ZShBTEFSTVMub3BlbiwgewogICAgICB3aGVuOiBuZXh0TG9jYWxUaW1lKDksIDQ5KS5nZXRUaW1lKCkKICAgIH0pOwogICAgLy8gRGFpbHkgdGFza3MgcnVuIGZpcnN0IGF0IDA5OjQ5OyB0aGUgaG90IGl0ZW1zIGFyZSBoYW5kbGVkIGJ5IHRoZSAwOTo1OSBwcmVoZWF0LgogICAgYXdhaXQgY2hyb21lLmFsYXJtcy5jcmVhdGUoQUxBUk1TLmhvdCwgewogICAgICB3aGVuOiBuZXh0TG9jYWxUaW1lKDksIDU5LCA0MCkuZ2V0VGltZSgpCiAgICB9KTsKfQoKYXN5bmMgZnVuY3Rpb24gZmluZFBhZ2VUYWIoa2luZCkgewogIGNvbnN0IG1hcmtlciA9IFBBR0VfTUFUQ0hFUlNba2luZF07CiAgY29uc3QgdGFicyA9IGF3YWl0IGNocm9tZS50YWJzLnF1ZXJ5KHt9KTsKICByZXR1cm4gdGFicy5maW5kKCh0YWIpID0+IHRhYi51cmwgJiYgdGFiLnVybC5pbmNsdWRlcyhtYXJrZXIpKSB8fCBudWxsOwp9Cgphc3luYyBmdW5jdGlvbiBlbnN1cmVQYWdlVGFiKGtpbmQsIG9wdGlvbnMgPSB7fSkgewogIGNvbnN0IHsgYWN0aXZlID0gZmFsc2UsIHJlbG9hZEV4aXN0aW5nID0gZmFsc2UgfSA9IG9wdGlvbnM7CiAgbGV0IHRhYiA9IGF3YWl0IGZpbmRQYWdlVGFiKGtpbmQpOwoKICBpZiAoIXRhYikgewogICAgdGFiID0gYXdhaXQgY2hyb21lLnRhYnMuY3JlYXRlKHsKICAgICAgdXJsOiBQQUdFU1traW5kXSwKICAgICAgYWN0aXZlCiAgICB9KTsKICB9IGVsc2UgewogICAgaWYgKHJlbG9hZEV4aXN0aW5nKSB7CiAgICAgIGF3YWl0IGNocm9tZS50YWJzLnJlbG9hZCh0YWIuaWQpOwogICAgfQogICAgaWYgKGFjdGl2ZSkgewogICAgICBhd2FpdCBjaHJvbWUudGFicy51cGRhdGUodGFiLmlkLCB7IGFjdGl2ZTogdHJ1ZSB9KTsKICAgICAgaWYgKHRhYi53aW5kb3dJZCAhPSBudWxsKSB7CiAgICAgICAgYXdhaXQgY2hyb21lLndpbmRvd3MudXBkYXRlKHRhYi53aW5kb3dJZCwgeyBmb2N1c2VkOiB0cnVlIH0pOwogICAgICB9CiAgICB9CiAgfQoKICByZXR1cm4gdGFiOwp9Cgphc3luYyBmdW5jdGlvbiBzZW5kVG9UYWIodGFiSWQsIG1lc3NhZ2UsIGF0dGVtcHRzID0gOCkgewogIGZvciAobGV0IGF0dGVtcHQgPSAwOyBhdHRlbXB0IDwgYXR0ZW1wdHM7IGF0dGVtcHQgKz0gMSkgewogICAgdHJ5IHsKICAgICAgYXdhaXQgY2hyb21lLnRhYnMuc2VuZE1lc3NhZ2UodGFiSWQsIG1lc3NhZ2UpOwogICAgICByZXR1cm4gdHJ1ZTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIGlmIChhdHRlbXB0ID09PSBhdHRlbXB0cyAtIDEpIHsKICAgICAgICBjb25zb2xlLndhcm4oIldQUyBhc3Npc3RhbnQ6IGNvbnRlbnQgc2NyaXB0IHVuYXZhaWxhYmxlIiwgZXJyb3IpOwogICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgfQogICAgICBhd2FpdCBuZXcgUHJvbWlzZSgocmVzb2x2ZSkgPT4gc2V0VGltZW91dChyZXNvbHZlLCA2MDApKTsKICAgIH0KICB9CiAgcmV0dXJuIGZhbHNlOwp9CgpmdW5jdGlvbiBwcnVuZUxvZ3MobG9ncykgewogIGNvbnN0IGN1dG9mZiA9IERhdGUubm93KCkgLSBMT0dfUkVURU5USU9OX0RBWVMgKiAyNCAqIDYwICogNjAgKiAxMDAwOwogIHJldHVybiBsb2dzLmZpbHRlcigoaXRlbSkgPT4gewogICAgY29uc3QgdGltZSA9IG5ldyBEYXRlKGl0ZW0/LnRpbWUpLmdldFRpbWUoKTsKICAgIHJldHVybiBOdW1iZXIuaXNGaW5pdGUodGltZSkgJiYgdGltZSA+PSBjdXRvZmY7CiAgfSk7Cn0KCmFzeW5jIGZ1bmN0aW9uIHJlY29yZExvZyhlbnRyeSkgewogIGNvbnN0IGRhdGEgPSBhd2FpdCBjaHJvbWUuc3RvcmFnZS5sb2NhbC5nZXQoeyBsb2dzOiBbXSB9KTsKICBjb25zdCBsb2dzID0gQXJyYXkuaXNBcnJheShkYXRhLmxvZ3MpID8gZGF0YS5sb2dzIDogW107CiAgY29uc3QgcmV0YWluZWQgPSBwcnVuZUxvZ3MobG9ncyk7CiAgcmV0YWluZWQudW5zaGlmdCh7CiAgICB0aW1lOiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksCiAgICBsZXZlbDogZW50cnkubGV2ZWwgfHwgImluZm8iLAogICAgbWVzc2FnZTogZW50cnkubWVzc2FnZSB8fCBTdHJpbmcoZW50cnkpCiAgfSk7CiAgYXdhaXQgY2hyb21lLnN0b3JhZ2UubG9jYWwuc2V0KHsgbG9nczogcmV0YWluZWQuc2xpY2UoMCwgTUFYX0xPR1MpIH0pOwp9Cgphc3luYyBmdW5jdGlvbiBub3RpZnkodGl0bGUsIG1lc3NhZ2UsIHJlcXVpcmVBdHRlbnRpb24gPSBmYWxzZSkgewogIGlmIChyZXF1aXJlQXR0ZW50aW9uKSB7CiAgICBhd2FpdCBjaHJvbWUuYWN0aW9uLnNldEJhZGdlQmFja2dyb3VuZENvbG9yKHsgY29sb3I6ICIjRDk0MzVDIiB9KTsKICAgIGF3YWl0IGNocm9tZS5hY3Rpb24uc2V0QmFkZ2VUZXh0KHsgdGV4dDogIiEiIH0pOwogIH0KCiAgdHJ5IHsKICAgIGF3YWl0IGNocm9tZS5ub3RpZmljYXRpb25zLmNyZWF0ZShgd3BzLWFzc2lzdGFudC0ke0RhdGUubm93KCl9YCwgewogICAgICB0eXBlOiAiYmFzaWMiLAogICAgICBpY29uVXJsOiBjaHJvbWUucnVudGltZS5nZXRVUkwoImljb25zL2ljb24xMjgucG5nIiksCiAgICAgIHRpdGxlLAogICAgICBtZXNzYWdlLAogICAgICBwcmlvcml0eTogcmVxdWlyZUF0dGVudGlvbiA/IDIgOiAwCiAgICB9KTsKICB9IGNhdGNoIChlcnJvcikgewogICAgY29uc29sZS53YXJuKCJXUFMgYXNzaXN0YW50OiBub3RpZmljYXRpb24gZmFpbGVkIiwgZXJyb3IpOwogIH0KfQoKYXN5bmMgZnVuY3Rpb24gc2V0SG90UGVuZGluZyhzdGF0ZSA9IHt9KSB7CiAgYXdhaXQgY2hyb21lLnN0b3JhZ2UubG9jYWwuc2V0KHsKICAgIGhvdFBlbmRpbmc6IHsKICAgICAgZGF0ZTogbG9jYWxEYXRlS2V5KCksCiAgICAgIGF0OiBEYXRlLm5vdygpLAogICAgICBzdGFnZTogIm1lbWJlciIsCiAgICAgIG1lbWJlclJlZnJlc2hlczogMCwKICAgICAgcG9pbnRzUmVmcmVzaGVzOiAwLAogICAgICAuLi5zdGF0ZQogICAgfQogIH0pOwp9Cgphc3luYyBmdW5jdGlvbiBnZXRIb3RQZW5kaW5nKCkgewogIGNvbnN0IGRhdGEgPSBhd2FpdCBjaHJvbWUuc3RvcmFnZS5sb2NhbC5nZXQoeyBob3RQZW5kaW5nOiBudWxsIH0pOwogIGNvbnN0IHBlbmRpbmcgPSBkYXRhLmhvdFBlbmRpbmc7CiAgaWYgKCFwZW5kaW5nIHx8IHBlbmRpbmcuZGF0ZSAhPT0gbG9jYWxEYXRlS2V5KCkpIHsKICAgIHJldHVybiBudWxsOwogIH0KCiAgcmV0dXJuIERhdGUubm93KCkgLSBOdW1iZXIocGVuZGluZy5hdCkgPCAxMCAqIDYwICogMTAwMAogICAgPyBwZW5kaW5nCiAgICA6IG51bGw7Cn0KCmFzeW5jIGZ1bmN0aW9uIHVwZGF0ZUhvdFBlbmRpbmcocGF0Y2ggPSB7fSkgewogIGNvbnN0IHBlbmRpbmcgPSBhd2FpdCBnZXRIb3RQZW5kaW5nKCk7CiAgaWYgKCFwZW5kaW5nKSB7CiAgICByZXR1cm4gbnVsbDsKICB9CiAgY29uc3QgdXBkYXRlZCA9IHsgLi4ucGVuZGluZywgLi4ucGF0Y2ggfTsKICBhd2FpdCBjaHJvbWUuc3RvcmFnZS5sb2NhbC5zZXQoeyBob3RQZW5kaW5nOiB1cGRhdGVkIH0pOwogIHJldHVybiB1cGRhdGVkOwp9Cgphc3luYyBmdW5jdGlvbiBjbGVhckhvdFBlbmRpbmcoKSB7CiAgYXdhaXQgY2hyb21lLnN0b3JhZ2UubG9jYWwucmVtb3ZlKCJob3RQZW5kaW5nIik7Cn0KCmFzeW5jIGZ1bmN0aW9uIG9wZW5EYWlseVBhZ2VzKCkgewogIGlmICghKGF3YWl0IGlzRW5hYmxlZCgpKSkgewogICAgcmV0dXJuOwogIH0KCiAgYXdhaXQgZW5zdXJlUGFnZVRhYigiYmVuZWZpdHMiLCB7IHJlbG9hZEV4aXN0aW5nOiB0cnVlIH0pOwogIGNvbnN0IHRhc2tUYWIgPSBhd2FpdCBlbnN1cmVQYWdlVGFiKCJ0YXNrIiwgeyByZWxvYWRFeGlzdGluZzogdHJ1ZSB9KTsKICBjb25zdCBpYW10eHRUYWIgPSBhd2FpdCBlbnN1cmVQYWdlVGFiKCJpYW10eHQiLCB7IHJlbG9hZEV4aXN0aW5nOiB0cnVlIH0pOwogIGF3YWl0IHJlY29yZExvZyh7CiAgICBtZXNzYWdlOiAi5bey5omT5byA5Lu75Yqh5Lit5b+D44CB56aP5Yip5Lit5b+D5LiOIGlhbXR4dCDnrb7liLDpobXvvIzlhYjmiafooYzml6XluLjku7vliqHvvIzpmZDph4/niIbmrL7nlZnliLAgMTA6MDDjgIIiCiAgfSk7CiAgYXdhaXQgbmV3IFByb21pc2UoKHJlc29sdmUpID0+IHNldFRpbWVvdXQocmVzb2x2ZSwgMjUwMCkpOwogIGF3YWl0IFByb21pc2UuYWxsKFsKICAgIHNlbmRUb1RhYih0YXNrVGFiLmlkLCB7IHR5cGU6ICJydW4tdGFzay1ub3ciIH0sIDEwKSwKICAgIHNlbmRUb1RhYihpYW10eHRUYWIuaWQsIHsgdHlwZTogInJ1bi1pYW10eHQtbm93IiB9LCAxMCkKICBdKTsKfQoKYXN5bmMgZnVuY3Rpb24gcHJlcGFyZUhvdERyYXdpbmcoKSB7CiAgaWYgKCEoYXdhaXQgaXNFbmFibGVkKCkpKSB7CiAgICByZXR1cm47CiAgfQoKICBjb25zdCB0YWIgPSBhd2FpdCBlbnN1cmVQYWdlVGFiKCJiZW5lZml0cyIsIHsKICAgIGFjdGl2ZTogdHJ1ZSwKICAgIHJlbG9hZEV4aXN0aW5nOiBmYWxzZQogIH0pOwogIGNvbnN0IHNlbnQgPSBhd2FpdCBzZW5kVG9UYWIodGFiLmlkLCB7IHR5cGU6ICJwcmVwYXJlLWhvdCIgfSwgMTIpOwogIGlmICghc2VudCkgewogICAgYXdhaXQgY2hyb21lLnRhYnMucmVsb2FkKHRhYi5pZCk7CiAgICBhd2FpdCBzZW5kVG9UYWIodGFiLmlkLCB7IHR5cGU6ICJwcmVwYXJlLWhvdCIgfSwgMTIpOwogIH0KfQoKYXN5bmMgZnVuY3Rpb24gcnVuTm93KCkgewogIGNvbnN0IGJlbmVmaXRzVGFiID0gYXdhaXQgZW5zdXJlUGFnZVRhYigiYmVuZWZpdHMiLCB7IGFjdGl2ZTogdHJ1ZSB9KTsKICBjb25zdCB0YXNrVGFiID0gYXdhaXQgZW5zdXJlUGFnZVRhYigidGFzayIsIHsgYWN0aXZlOiBmYWxzZSB9KTsKICBjb25zdCBpYW10eHRUYWIgPSBhd2FpdCBlbnN1cmVQYWdlVGFiKCJpYW10eHQiLCB7IGFjdGl2ZTogZmFsc2UgfSk7CgogIGF3YWl0IFByb21pc2UuYWxsKFsKICAgIHNlbmRUb1RhYih0YXNrVGFiLmlkLCB7IHR5cGU6ICJydW4tdGFzay1ub3ciIH0sIDEyKSwKICAgIHNlbmRUb1RhYihpYW10eHRUYWIuaWQsIHsgdHlwZTogInJ1bi1pYW10eHQtbm93IiwgZm9yY2U6IHRydWUgfSwgMTIpCiAgXSk7CiAgYXdhaXQgc2VuZFRvVGFiKGJlbmVmaXRzVGFiLmlkLCB7IHR5cGU6ICJydW4tYWxsLW5vdyIgfSwgMTIpOwogIGF3YWl0IHJlY29yZExvZyh7IG1lc3NhZ2U6ICLlt7Llj5HpgIHnq4vljbPmiafooYzmjIfku6TjgIIiIH0pOwp9CgpjaHJvbWUucnVudGltZS5vbkluc3RhbGxlZC5hZGRMaXN0ZW5lcigoKSA9PiB7CiAgc2NoZWR1bGVBbGFybXMoKTsKICByZWNvcmRMb2coeyBtZXNzYWdlOiAiV1BTIOemj+WIqeiHquWKqOWKqeaJi+W3suWuieijheOAgiIgfSk7Cn0pOwoKY2hyb21lLnJ1bnRpbWUub25TdGFydHVwLmFkZExpc3RlbmVyKCgpID0+IHsKICBzY2hlZHVsZUFsYXJtcygpOwp9KTsKCmNocm9tZS5hbGFybXMub25BbGFybS5hZGRMaXN0ZW5lcihhc3luYyAoYWxhcm0pID0+IHsKICB0cnkgewogICAgaWYgKGFsYXJtLm5hbWUgPT09IEFMQVJNUy5vcGVuKSB7CiAgICAgIGF3YWl0IG9wZW5EYWlseVBhZ2VzKCk7CiAgICAgIGF3YWl0IHNjaGVkdWxlQWxhcm1zKCk7CiAgICAgIHJldHVybjsKICAgIH0KCiAgICBpZiAoYWxhcm0ubmFtZSA9PT0gQUxBUk1TLmhvdCkgewogICAgICBhd2FpdCBwcmVwYXJlSG90RHJhd2luZygpOwogICAgICBhd2FpdCBzY2hlZHVsZUFsYXJtcygpOwogICAgfQogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICBjb25zb2xlLmVycm9yKCJXUFMgYXNzaXN0YW50IGFsYXJtIGVycm9yIiwgZXJyb3IpOwogICAgYXdhaXQgcmVjb3JkTG9nKHsKICAgICAgbGV2ZWw6ICJlcnJvciIsCiAgICAgIG1lc3NhZ2U6IGDlrprml7bku7vliqHlpLHotKXvvJoke2Vycm9yLm1lc3NhZ2UgfHwgZXJyb3J9YAogICAgfSk7CiAgfQp9KTsKCmNocm9tZS5ydW50aW1lLm9uTWVzc2FnZS5hZGRMaXN0ZW5lcigobWVzc2FnZSwgc2VuZGVyLCBzZW5kUmVzcG9uc2UpID0+IHsKICAoYXN5bmMgKCkgPT4gewogICAgc3dpdGNoIChtZXNzYWdlPy50eXBlKSB7CiAgICAgIGNhc2UgImdldC1zdGF0ZSI6IHsKICAgICAgICBjb25zdCBkYXRhID0gYXdhaXQgY2hyb21lLnN0b3JhZ2UubG9jYWwuZ2V0KHsKICAgICAgICAgIGVuYWJsZWQ6IHRydWUsCiAgICAgICAgICBsb2dzOiBbXQogICAgICAgIH0pOwogICAgICAgIGNvbnN0IGxvZ3MgPSBwcnVuZUxvZ3MoQXJyYXkuaXNBcnJheShkYXRhLmxvZ3MpID8gZGF0YS5sb2dzIDogW10pOwogICAgICAgIGF3YWl0IGNocm9tZS5zdG9yYWdlLmxvY2FsLnNldCh7IGxvZ3M6IGxvZ3Muc2xpY2UoMCwgTUFYX0xPR1MpIH0pOwogICAgICAgIGNvbnN0IG9wZW5BbGFybSA9IGF3YWl0IGNocm9tZS5hbGFybXMuZ2V0KEFMQVJNUy5vcGVuKTsKICAgICAgICBjb25zdCBob3RBbGFybSA9IGF3YWl0IGNocm9tZS5hbGFybXMuZ2V0KEFMQVJNUy5ob3QpOwogICAgICAgIHNlbmRSZXNwb25zZSh7CiAgICAgICAgICBlbmFibGVkOiBkYXRhLmVuYWJsZWQgIT09IGZhbHNlLAogICAgICAgICAgbG9ncywKICAgICAgICAgIG9wZW5BbGFybUF0OiBvcGVuQWxhcm0/LnNjaGVkdWxlZFRpbWUgfHwgbnVsbCwKICAgICAgICAgIGhvdEFsYXJtQXQ6IGhvdEFsYXJtPy5zY2hlZHVsZWRUaW1lIHx8IG51bGwKICAgICAgICB9KTsKICAgICAgICByZXR1cm47CiAgICAgIH0KCiAgICAgIGNhc2UgInNldC1lbmFibGVkIjogewogICAgICAgIGF3YWl0IGNocm9tZS5zdG9yYWdlLmxvY2FsLnNldCh7IGVuYWJsZWQ6IEJvb2xlYW4obWVzc2FnZS5lbmFibGVkKSB9KTsKICAgICAgICBhd2FpdCBzY2hlZHVsZUFsYXJtcygpOwogICAgICAgIGF3YWl0IHJlY29yZExvZyh7CiAgICAgICAgICBtZXNzYWdlOiBtZXNzYWdlLmVuYWJsZWQgPyAi6Ieq5Yqo5Lu75Yqh5bey5ZCv55So44CCIiA6ICLoh6rliqjku7vliqHlt7LmmoLlgZzjgIIiCiAgICAgICAgfSk7CiAgICAgICAgc2VuZFJlc3BvbnNlKHsgb2s6IHRydWUgfSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CgogICAgICBjYXNlICJvcGVuLXBhZ2VzIjogewogICAgICAgIGF3YWl0IG9wZW5EYWlseVBhZ2VzKCk7CiAgICAgICAgc2VuZFJlc3BvbnNlKHsgb2s6IHRydWUgfSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CgogICAgICBjYXNlICJydW4tbm93IjogewogICAgICAgIGF3YWl0IHJ1bk5vdygpOwogICAgICAgIHNlbmRSZXNwb25zZSh7IG9rOiB0cnVlIH0pOwogICAgICAgIHJldHVybjsKICAgICAgfQoKICAgICAgY2FzZSAibG9nIjogewogICAgICAgIGF3YWl0IHJlY29yZExvZyhtZXNzYWdlLmVudHJ5IHx8IHsgbWVzc2FnZTogbWVzc2FnZS5tZXNzYWdlIH0pOwogICAgICAgIGlmIChtZXNzYWdlLmNsZWFyQmFkZ2UpIHsKICAgICAgICAgIGF3YWl0IGNocm9tZS5hY3Rpb24uc2V0QmFkZ2VUZXh0KHsgdGV4dDogIiIgfSk7CiAgICAgICAgfQogICAgICAgIHNlbmRSZXNwb25zZSh7IG9rOiB0cnVlIH0pOwogICAgICAgIHJldHVybjsKICAgICAgfQoKICAgICAgY2FzZSAibm90aWZ5IjogewogICAgICAgIGF3YWl0IG5vdGlmeSgKICAgICAgICAgIG1lc3NhZ2UudGl0bGUgfHwgIldQUyDnpo/liKnoh6rliqjliqnmiYsiLAogICAgICAgICAgbWVzc2FnZS5tZXNzYWdlIHx8ICIiLAogICAgICAgICAgQm9vbGVhbihtZXNzYWdlLnJlcXVpcmVBdHRlbnRpb24pCiAgICAgICAgKTsKICAgICAgICBzZW5kUmVzcG9uc2UoeyBvazogdHJ1ZSB9KTsKICAgICAgICByZXR1cm47CiAgICAgIH0KCiAgICAgIGNhc2UgImhvdC1wZW5kaW5nLXNldCI6IHsKICAgICAgICBhd2FpdCBzZXRIb3RQZW5kaW5nKG1lc3NhZ2Uuc3RhdGUgfHwge30pOwogICAgICAgIHNlbmRSZXNwb25zZSh7IG9rOiB0cnVlIH0pOwogICAgICAgIHJldHVybjsKICAgICAgfQoKICAgICAgY2FzZSAiaG90LXBlbmRpbmctZ2V0IjogewogICAgICAgIHNlbmRSZXNwb25zZSh7IHBlbmRpbmc6IGF3YWl0IGdldEhvdFBlbmRpbmcoKSB9KTsKICAgICAgICByZXR1cm47CiAgICAgIH0KCiAgICAgIGNhc2UgImhvdC1wZW5kaW5nLXVwZGF0ZSI6IHsKICAgICAgICBzZW5kUmVzcG9uc2UoeyBwZW5kaW5nOiBhd2FpdCB1cGRhdGVIb3RQZW5kaW5nKG1lc3NhZ2UucGF0Y2ggfHwge30pIH0pOwogICAgICAgIHJldHVybjsKICAgICAgfQoKICAgICAgY2FzZSAiaG90LXBlbmRpbmctY2xlYXIiOiB7CiAgICAgICAgYXdhaXQgY2xlYXJIb3RQZW5kaW5nKCk7CiAgICAgICAgc2VuZFJlc3BvbnNlKHsgb2s6IHRydWUgfSk7CiAgICAgICAgcmV0dXJuOwogICAgICB9CgogICAgICBjYXNlICJyb3V0aW5lLWNsYWltIjogewogICAgICAgIGNvbnN0IGRhdGEgPSBhd2FpdCBjaHJvbWUuc3RvcmFnZS5sb2NhbC5nZXQoeyByb3V0aW5lRGF0ZTogIiIgfSk7CiAgICAgICAgY29uc3QgdG9kYXkgPSBsb2NhbERhdGVLZXkoKTsKICAgICAgICBpZiAoIW1lc3NhZ2UuZm9yY2UgJiYgZGF0YS5yb3V0aW5lRGF0ZSA9PT0gdG9kYXkpIHsKICAgICAgICAgIHNlbmRSZXNwb25zZSh7IGNsYWltZWQ6IHRydWUgfSk7CiAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGF3YWl0IGNocm9tZS5zdG9yYWdlLmxvY2FsLnNldCh7IHJvdXRpbmVEYXRlOiB0b2RheSB9KTsKICAgICAgICBzZW5kUmVzcG9uc2UoeyBjbGFpbWVkOiBmYWxzZSB9KTsKICAgICAgICByZXR1cm47CiAgICAgIH0KCiAgICAgIGNhc2UgInJvdXRpbmUtcmVsZWFzZSI6IHsKICAgICAgICBjb25zdCBkYXRhID0gYXdhaXQgY2hyb21lLnN0b3JhZ2UubG9jYWwuZ2V0KHsgcm91dGluZURhdGU6ICIiIH0pOwogICAgICAgIGlmIChkYXRhLnJvdXRpbmVEYXRlID09PSBsb2NhbERhdGVLZXkoKSkgewogICAgICAgICAgYXdhaXQgY2hyb21lLnN0b3JhZ2UubG9jYWwucmVtb3ZlKCJyb3V0aW5lRGF0ZSIpOwogICAgICAgIH0KICAgICAgICBzZW5kUmVzcG9uc2UoeyBvazogdHJ1ZSB9KTsKICAgICAgICByZXR1cm47CiAgICAgIH0KCiAgICAgIGRlZmF1bHQ6CiAgICAgICAgc2VuZFJlc3BvbnNlKHsgb2s6IGZhbHNlLCByZWFzb246ICJ1bmtub3duLW1lc3NhZ2UiIH0pOwogICAgfQogIH0pKCkuY2F0Y2goYXN5bmMgKGVycm9yKSA9PiB7CiAgICBjb25zb2xlLmVycm9yKCJXUFMgYXNzaXN0YW50IG1lc3NhZ2UgZXJyb3IiLCBlcnJvcik7CiAgICB0cnkgewogICAgICBhd2FpdCByZWNvcmRMb2coewogICAgICAgIGxldmVsOiAiZXJyb3IiLAogICAgICAgIG1lc3NhZ2U6IGDmianlsZXplJnor6/vvJoke2Vycm9yLm1lc3NhZ2UgfHwgZXJyb3J9YAogICAgICB9KTsKICAgIH0gY2F0Y2ggewogICAgICAvLyBJZ25vcmUgc2Vjb25kYXJ5IHN0b3JhZ2UgZmFpbHVyZXMuCiAgICB9CiAgICBzZW5kUmVzcG9uc2UoeyBvazogZmFsc2UsIGVycm9yOiBTdHJpbmcoZXJyb3I/Lm1lc3NhZ2UgfHwgZXJyb3IpIH0pOwogIH0pOwoKICByZXR1cm4gdHJ1ZTsKfSk7Cg==
+const PAGES = {
+  task: "https://personal-act.wps.cn/rubik2/portal/HD2025031821201822/YM2025040908558269?cs_from=dzx&tcmp=dzx&position=pc_ysmb1003_pc_dzx_rwzx&hide-banner-userinfo=1",
+  benefits:
+    "https://personal-act.wps.cn/rubik2/portal/HD2025031721339450/YM2025031721331326?position=android_aty_fl_grzx2002",
+  iamtxt: "https://www.iamtxt.com/"
+};
+
+const PAGE_MATCHERS = {
+  task: "/HD2025031821201822/",
+  benefits: "/HD2025031721339450/",
+  iamtxt: "iamtxt.com"
+};
+
+const ALARMS = {
+  open: "wps-daily-open",
+  hot: "wps-hot-prepare"
+};
+
+const LOG_RETENTION_DAYS = 7;
+const MAX_LOGS = 2000;
+
+function nextLocalTime(hour, minute, second = 0) {
+  const now = new Date();
+  const target = new Date(now);
+  target.setHours(hour, minute, second, 0);
+  if (target.getTime() <= now.getTime()) {
+    target.setDate(target.getDate() + 1);
+  }
+  return target;
+}
+
+function localDateKey(date = new Date()) {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+}
+
+async function isEnabled() {
+  const data = await chrome.storage.local.get({ enabled: true });
+  return data.enabled !== false;
+}
+
+async function scheduleAlarms() {
+  await chrome.alarms.clear(ALARMS.open);
+  await chrome.alarms.clear(ALARMS.hot);
+
+  if (!(await isEnabled())) {
+    return;
+  }
+
+    await chrome.alarms.create(ALARMS.open, {
+      when: nextLocalTime(9, 49).getTime()
+    });
+    // Daily tasks run first at 09:49; the hot items are handled by the 09:59 preheat.
+    await chrome.alarms.create(ALARMS.hot, {
+      when: nextLocalTime(9, 59, 40).getTime()
+    });
+}
+
+async function findPageTab(kind) {
+  const marker = PAGE_MATCHERS[kind];
+  const tabs = await chrome.tabs.query({});
+  return tabs.find((tab) => tab.url && tab.url.includes(marker)) || null;
+}
+
+async function ensurePageTab(kind, options = {}) {
+  const { active = false, reloadExisting = false } = options;
+  let tab = await findPageTab(kind);
+
+  if (!tab) {
+    tab = await chrome.tabs.create({
+      url: PAGES[kind],
+      active
+    });
+  } else {
+    if (reloadExisting) {
+      await chrome.tabs.reload(tab.id);
+    }
+    if (active) {
+      await chrome.tabs.update(tab.id, { active: true });
+      if (tab.windowId != null) {
+        await chrome.windows.update(tab.windowId, { focused: true });
+      }
+    }
+  }
+
+  return tab;
+}
+
+async function sendToTab(tabId, message, attempts = 8) {
+  for (let attempt = 0; attempt < attempts; attempt += 1) {
+    try {
+      await chrome.tabs.sendMessage(tabId, message);
+      return true;
+    } catch (error) {
+      if (attempt === attempts - 1) {
+        console.warn("WPS assistant: content script unavailable", error);
+        return false;
+      }
+      await new Promise((resolve) => setTimeout(resolve, 600));
+    }
+  }
+  return false;
+}
+
+function pruneLogs(logs) {
+  const cutoff = Date.now() - LOG_RETENTION_DAYS * 24 * 60 * 60 * 1000;
+  return logs.filter((item) => {
+    const time = new Date(item?.time).getTime();
+    return Number.isFinite(time) && time >= cutoff;
+  });
+}
+
+async function recordLog(entry) {
+  const data = await chrome.storage.local.get({ logs: [] });
+  const logs = Array.isArray(data.logs) ? data.logs : [];
+  const retained = pruneLogs(logs);
+  retained.unshift({
+    time: new Date().toISOString(),
+    level: entry.level || "info",
+    message: entry.message || String(entry)
+  });
+  await chrome.storage.local.set({ logs: retained.slice(0, MAX_LOGS) });
+}
+
+async function notify(title, message, requireAttention = false) {
+  if (requireAttention) {
+    await chrome.action.setBadgeBackgroundColor({ color: "#D9435C" });
+    await chrome.action.setBadgeText({ text: "!" });
+  }
+
+  try {
+    await chrome.notifications.create(`wps-assistant-${Date.now()}`, {
+      type: "basic",
+      iconUrl: chrome.runtime.getURL("icons/icon128.png"),
+      title,
+      message,
+      priority: requireAttention ? 2 : 0
+    });
+  } catch (error) {
+    console.warn("WPS assistant: notification failed", error);
+  }
+}
+
+async function setHotPending(state = {}) {
+  await chrome.storage.local.set({
+    hotPending: {
+      date: localDateKey(),
+      at: Date.now(),
+      stage: "member",
+      memberRefreshes: 0,
+      pointsRefreshes: 0,
+      ...state
+    }
+  });
+}
+
+async function getHotPending() {
+  const data = await chrome.storage.local.get({ hotPending: null });
+  const pending = data.hotPending;
+  if (!pending || pending.date !== localDateKey()) {
+    return null;
+  }
+
+  return Date.now() - Number(pending.at) < 10 * 60 * 1000
+    ? pending
+    : null;
+}
+
+async function updateHotPending(patch = {}) {
+  const pending = await getHotPending();
+  if (!pending) {
+    return null;
+  }
+  const updated = { ...pending, ...patch };
+  await chrome.storage.local.set({ hotPending: updated });
+  return updated;
+}
+
+async function clearHotPending() {
+  await chrome.storage.local.remove("hotPending");
+}
+
+async function openDailyPages() {
+  if (!(await isEnabled())) {
+    return;
+  }
+
+  await ensurePageTab("benefits", { reloadExisting: true });
+  const taskTab = await ensurePageTab("task", { reloadExisting: true });
+  const iamtxtTab = await ensurePageTab("iamtxt", { reloadExisting: true });
+  await recordLog({
+    message: "已打开任务中心、福利中心与 iamtxt 签到页，先执行日常任务，限量爆款留到 10:00。"
+  });
+  await new Promise((resolve) => setTimeout(resolve, 2500));
+  await Promise.all([
+    sendToTab(taskTab.id, { type: "run-task-now" }, 10),
+    sendToTab(iamtxtTab.id, { type: "run-iamtxt-now" }, 10)
+  ]);
+}
+
+async function prepareHotDrawing() {
+  if (!(await isEnabled())) {
+    return;
+  }
+
+  const tab = await ensurePageTab("benefits", {
+    active: true,
+    reloadExisting: false
+  });
+  const sent = await sendToTab(tab.id, { type: "prepare-hot" }, 12);
+  if (!sent) {
+    await chrome.tabs.reload(tab.id);
+    await sendToTab(tab.id, { type: "prepare-hot" }, 12);
+  }
+}
+
+async function runNow() {
+  const benefitsTab = await ensurePageTab("benefits", { active: true });
+  const taskTab = await ensurePageTab("task", { active: false });
+  const iamtxtTab = await ensurePageTab("iamtxt", { active: false });
+
+  await Promise.all([
+    sendToTab(taskTab.id, { type: "run-task-now" }, 12),
+    sendToTab(iamtxtTab.id, { type: "run-iamtxt-now", force: true }, 12)
+  ]);
+  await sendToTab(benefitsTab.id, { type: "run-all-now" }, 12);
+  await recordLog({ message: "已发送立即执行指令。" });
+}
+
+chrome.runtime.onInstalled.addListener(() => {
+  scheduleAlarms();
+  recordLog({ message: "WPS 福利自动助手已安装。" });
+});
+
+chrome.runtime.onStartup.addListener(() => {
+  scheduleAlarms();
+});
+
+chrome.alarms.onAlarm.addListener(async (alarm) => {
+  try {
+    if (alarm.name === ALARMS.open) {
+      await openDailyPages();
+      await scheduleAlarms();
+      return;
+    }
+
+    if (alarm.name === ALARMS.hot) {
+      await prepareHotDrawing();
+      await scheduleAlarms();
+    }
+  } catch (error) {
+    console.error("WPS assistant alarm error", error);
+    await recordLog({
+      level: "error",
+      message: `定时任务失败：${error.message || error}`
+    });
+  }
+});
+
+chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
+  (async () => {
+    switch (message?.type) {
+      case "get-state": {
+        const data = await chrome.storage.local.get({
+          enabled: true,
+          logs: []
+        });
+        const logs = pruneLogs(Array.isArray(data.logs) ? data.logs : []);
+        await chrome.storage.local.set({ logs: logs.slice(0, MAX_LOGS) });
+        const openAlarm = await chrome.alarms.get(ALARMS.open);
+        const hotAlarm = await chrome.alarms.get(ALARMS.hot);
+        sendResponse({
+          enabled: data.enabled !== false,
+          logs,
+          openAlarmAt: openAlarm?.scheduledTime || null,
+          hotAlarmAt: hotAlarm?.scheduledTime || null
+        });
+        return;
+      }
+
+      case "set-enabled": {
+        await chrome.storage.local.set({ enabled: Boolean(message.enabled) });
+        await scheduleAlarms();
+        await recordLog({
+          message: message.enabled ? "自动任务已启用。" : "自动任务已暂停。"
+        });
+        sendResponse({ ok: true });
+        return;
+      }
+
+      case "open-pages": {
+        await openDailyPages();
+        sendResponse({ ok: true });
+        return;
+      }
+
+      case "run-now": {
+        await runNow();
+        sendResponse({ ok: true });
+        return;
+      }
+
+      case "log": {
+        await recordLog(message.entry || { message: message.message });
+        if (message.clearBadge) {
+          await chrome.action.setBadgeText({ text: "" });
+        }
+        sendResponse({ ok: true });
+        return;
+      }
+
+      case "notify": {
+        await notify(
+          message.title || "WPS 福利自动助手",
+          message.message || "",
+          Boolean(message.requireAttention)
+        );
+        sendResponse({ ok: true });
+        return;
+      }
+
+      case "hot-pending-set": {
+        await setHotPending(message.state || {});
+        sendResponse({ ok: true });
+        return;
+      }
+
+      case "hot-pending-get": {
+        sendResponse({ pending: await getHotPending() });
+        return;
+      }
+
+      case "hot-pending-update": {
+        sendResponse({ pending: await updateHotPending(message.patch || {}) });
+        return;
+      }
+
+      case "hot-pending-clear": {
+        await clearHotPending();
+        sendResponse({ ok: true });
+        return;
+      }
+
+      case "routine-claim": {
+        const data = await chrome.storage.local.get({ routineDate: "" });
+        const today = localDateKey();
+        if (!message.force && data.routineDate === today) {
+          sendResponse({ claimed: true });
+          return;
+        }
+        await chrome.storage.local.set({ routineDate: today });
+        sendResponse({ claimed: false });
+        return;
+      }
+
+      case "routine-release": {
+        const data = await chrome.storage.local.get({ routineDate: "" });
+        if (data.routineDate === localDateKey()) {
+          await chrome.storage.local.remove("routineDate");
+        }
+        sendResponse({ ok: true });
+        return;
+      }
+
+      default:
+        sendResponse({ ok: false, reason: "unknown-message" });
+    }
+  })().catch(async (error) => {
+    console.error("WPS assistant message error", error);
+    try {
+      await recordLog({
+        level: "error",
+        message: `扩展错误：${error.message || error}`
+      });
+    } catch {
+      // Ignore secondary storage failures.
+    }
+    sendResponse({ ok: false, error: String(error?.message || error) });
+  });
+
+  return true;
+});
