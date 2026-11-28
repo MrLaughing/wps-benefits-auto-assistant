@@ -1226,7 +1226,9 @@
       await sleep(1200);
       await runBenefitsRoutine();
     } else {
-      await log("福利中心已就绪，等待 10:00 自动任务或手动“立即执行”。");
+      await sleep(800);
+      await runBenefitsRoutine();
+      await log("日常任务已完成，等待 10:00 限量任务。");
     }
   }
 
@@ -1262,6 +1264,7 @@
 
       if (message?.type === "run-all-now") {
         await closeModal();
+        await runBenefitsRoutine({ force: true });
         if (new Date().getHours() >= 10) {
           const pendingResponse = await sendMessage({ type: "hot-pending-get" });
           const hotState = pendingResponse?.pending || {
@@ -1279,7 +1282,6 @@
           }
           await runSevenDayCardFinalPass();
         }
-        await runBenefitsRoutine({ force: true });
         sendResponse({ ok: true });
         return;
       }
